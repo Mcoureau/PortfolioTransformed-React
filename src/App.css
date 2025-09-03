@@ -1,0 +1,274 @@
+#root {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 2rem;
+  text-align: center;
+}
+
+/* Theme Variables */
+:root {
+  --bg-gradient: radial-gradient(circle, rgba(238, 174, 202, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  --text-color: #000000;
+  --nav-bg: #80b3f6;
+  --section-bg: #ffffff;
+}
+
+body.dark-theme {
+  --bg-gradient: radial-gradient(circle, #1a1a1a 0%, #121212 100%);
+  --text-color: #ffffff;
+  --nav-bg: #333;
+  --section-bg: #222;
+}
+
+/* Base Styles */
+body {
+  background: var(--bg-gradient);
+  color: var(--text-color);
+  font-family: fantasy, sans-serif;
+  margin: 0;
+  padding: 0;
+  transition: background 0.4s ease, color 0.4s ease;
+}
+
+/* Navigation */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  background-color: var(--nav-bg);
+  font-size: 17px;
+  justify-content: flex-start;
+  align-items: center;
+}
+
+nav li {
+  padding: 10px 15px;
+}
+
+nav li a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+/* Theme Toggle Button */
+#theme-toggle {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 0;
+  margin-left: auto;
+}
+
+#theme-toggle img {
+  width: 24px;
+  height: 24px;
+}
+
+/* Header */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 20px;
+}
+
+/* Section Titles */
+h1, h2, .projects {
+  text-align: center;
+  font-family: fantasy;
+}
+
+.helloworld {
+  font-size: 2.5rem;
+  margin-top: 40px;
+}
+
+.about-me {
+  font-size: 2rem;
+  margin-top: 60px;
+}
+
+.projects {
+  font-size: 28px;
+  font-weight: bold;
+  margin: 40px 0 20px;
+}
+
+/* Intro Section */
+.introduction {
+  text-align: center;
+  padding: 40px 20px;
+}
+
+/* Centered Image */
+.center-image, .center-imagery {
+  display: block;
+  margin: 20px auto;
+  max-width: 100%;
+  height: auto;
+}
+
+/* Taglines */
+.npower, .about-mep {
+  text-align: center;
+  max-width: 800px;
+  margin: 20px auto;
+  font-size: 18px;
+  padding: 10px;
+  background-color: var(--section-bg);
+  border-radius: 8px;
+}
+
+/* View Work Button */
+.viewwork {
+  margin: 20px auto;
+  display: block;
+  padding: 10px 20px;
+  font-family: fantasy;
+  font-size: 16px;
+  background-color: #121111;
+  border: 2px solid #ccc;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+/* Projects Section */
+.projects-wrapper {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding: 20px;
+}
+
+.projects-container {
+  width: 250px;
+  text-align: center;
+}
+
+.projects-container img {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.project-text {
+  margin-top: 10px;
+  font-size: 16px;
+  color: var(--text-color);
+}
+
+/* Contact Section */
+.contact-me {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+}
+
+fieldset {
+  width: 100%;
+  max-width: 600px;
+  padding: 20px;
+  border: 2px groove #ccc;
+  border-radius: 10px;
+  background-color: var(--section-bg);
+  color: var(--text-color);
+}
+
+input, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 12px 0;
+  font-size: 16px;
+  box-sizing: border-box;
+  border: 1px groove #ccc;
+  border-radius: 6px;
+  background-color: #fff;
+  color: #000;
+}
+
+textarea {
+  height: 155px;
+}
+
+input[type="submit"] {
+  cursor: pointer;
+  font-family: fantasy;
+  font-size: 16px;
+}
+/*Typewriter effect */
+.cursor {
+  font-weight: bold;
+  animation: blink 1s infinite;
+}
+
+@keyframes blink {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0; }
+}
+/* Scrollbar Styles */
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  background: #000000;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  background: linear-gradient(180deg, #eeaeca, #94bbe9);
+  border-radius: 10px;
+  border: 3px solid #f0f0f0;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: linear-gradient(180deg, #d16ba5, #86a8e7);
+}
+
+/*TYPREWRITER EFFECT */
+#typewriter {
+  white-space: pre-wrap; /* preserves line breaks */
+}
+/* Carousel Styles */
+.projects-carousel {
+  text-align: center;
+  margin: 2rem auto;
+}
+
+.carousel-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+.carousel-slide {
+  max-width: 400px;
+  text-align: center;
+}
+
+.carousel-image {
+  width: 100%;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.carousel-btn {
+  background: none;
+  border: none;
+  font-size: 2rem;
+  cursor: pointer;
+  color: inherit;
+}
+
+/* Footer */
+footer {
+  background: #111;          /* dark background so it stands out */
+  color: #f1f1f1;            /* light text */
+  text-align: center;
+  padding: 1.5rem 0;         /* some breathing space */
+  margin-top: 2rem;          /* push it down from content */
+}
